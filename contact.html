@@ -1,57 +1,56 @@
 
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contato — Magic Color</title>
+  <title>orange</title>
   <link rel="stylesheet" href="index.css">
 </head>
-<body class="tema-azul">
-  <header>
-    <h1>Contato</h1>
-    <p>Fale comigo sobre projetos, ideias ou novidades do Magic Color.</p>
-    <nav aria-label="Navegação principal">
-      <a href="index.html">Início</a>
-      <a href="page.html">Página</a>
-      <a href="projetc.html">Projetos</a>
-      <a href="purple.html">Roxo</a>
-      <a href="contact.html">Contato</a>
-    </nav>
-  </header>
+<body class="pagina-orange">
+  <nav>
+    <ul>
+    <li><a href="index.html"><span class="magic-colorido">magic-color</span></a></li>
+      <li><a href="page.html">blue</a></li>
+      <li><a href="projetc.html">red</a></li>
+      <li><a href="purple.html">purple</a></li>
+       <li><a href="contact.html">orange</a></li>
+    </ul>
+  </nav>
 
-  <main>
-    <section>
-      <h2>Envie uma mensagem</h2>
-      <form id="form-contato">
-        <label for="nome">Nome</label>
-        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+  <section class="caixa-magic">
+    <section class="caixa-magic">
+    <p>Laranja: O calor acolhedor que aproxima ideias e pessoas. Uma tonalidade vibrante que une entusiasmo, criatividade e vitalidade.</p>
 
-        <label for="email">E-mail</label>
-        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+    <button type="button" id="btn-curiosidade">Ver curiosidade</button>
+    <button type="button" id="btn-opacidade">Modo transparente</button>
 
-        <label for="mensagem">Mensagem</label>
-        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+    <p id="texto-curiosidade" class="escondido">
+      <strong>Curiosidade:</strong> o laranja mistura a energia do vermelho com a alegria do amarelo e costuma transmitir entusiasmo, criatividade e acolhimento.
+    </p>
 
-        <button type="submit">Enviar mensagem</button>
-      </form>
-      <p id="status-envio" aria-live="polite"></p>
-    </section>
-  </main>
+    <div class="paleta-cores">
+      <button type="button" class="amostra-cor" data-hex="#FFB347" style="background-color: #FFB347;">Pêssego </button>
+      <button type="button" class="amostra-cor" data-hex="#FF7F11" style="background-color: #FF7F11;">Laranja Forte </button>
+      <button type="button" class="amostra-cor" data-hex="#CC5500" style="background-color: #CC5500;">Queimado </button>
+    </div>
 
-  <footer>
-    <p>Magic Color — Portfólio</p>
+    <form id="form-contato" class="form-contato">
+      <input type="text" id="nome" placeholder="Seu nome" required>
+      <input type="email" id="email" placeholder="Seu e-mail" required>
+      <textarea id="mensagem" rows="3" placeholder="Sua mensagem sobre o projeto" required></textarea>
+      <button type="submit">Enviar mensagem</button>
+    </form>
+    <p id="feedback-form" class="escondido"></p>
+
+    <button type="button" id="btn-dica">Gerar dica de design</button>
+    <p id="texto-dica" class="caixa-dica"></p>
+  </section>
+
+  <footer class="rodape">
+    <p>Magic Color © <span id="ano-atual"></span> — Desenvolvido com HTML, CSS e JavaScript</p>
   </footer>
 
-  <script>
-    const form = document.getElementById("form-contato");
-    const statusEnvio = document.getElementById("status-envio");
-
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-      statusEnvio.textContent = "Mensagem preparada! (Formulário estático no GitHub Pages — para receber por e-mail de verdade, conecte um serviço como Formspree ou EmailJS.)";
-      form.reset();
-    });
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
