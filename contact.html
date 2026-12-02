@@ -1,1 +1,57 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato — Magic Color</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body class="tema-azul">
+  <header>
+    <h1>Contato</h1>
+    <p>Fale comigo sobre projetos, ideias ou novidades do Magic Color.</p>
+    <nav aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="page.html">Página</a>
+      <a href="projetc.html">Projetos</a>
+      <a href="purple.html">Roxo</a>
+      <a href="contact.html">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Envie uma mensagem</h2>
+      <form id="form-contato">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+
+        <button type="submit">Enviar mensagem</button>
+      </form>
+      <p id="status-envio" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Magic Color — Portfólio</p>
+  </footer>
+
+  <script>
+    const form = document.getElementById("form-contato");
+    const statusEnvio = document.getElementById("status-envio");
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      statusEnvio.textContent = "Mensagem preparada! (Formulário estático no GitHub Pages — para receber por e-mail de verdade, conecte um serviço como Formspree ou EmailJS.)";
+      form.reset();
+    });
+  </script>
+</body>
+</html>
