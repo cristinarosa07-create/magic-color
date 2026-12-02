@@ -3,8 +3,7 @@
 Projeto web multipágina temático dedicado à exploração de paletas de cores, navegação entre páginas e interações visuais na interface.
 
 ## 🔗 Acesso online
-- **Ver projeto:** https://cristinarosa07-create.github.io/cor-majica/
-
+- **Ver projeto:** https://cristinarosa07-create.github.io/magic-color/
 ## ✨ O que o projeto apresenta
 - Páginas temáticas organizadas por cores (como Roxo, Azul, Vermelho e Laranja)
 - Elementos interativos para visualização e curiosidades sobre cores
