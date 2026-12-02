@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paleta & Atmosfera — Portfólio Web</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body class="pagina-colorido">
+<nav>
+ 
+  <ul>
+    <li><a href="index.html"><span class="magic-colorido">magic-color</span></a></li>
+    <li><a href="page.html">blue</a></li>
+    <li><a href="projetc.html">red</a></li>
+    <li><a href="purple.html">purple</a></li>
+    <li><a href="contact.html">orange</a></li>
+  </ul>
+</nav>
+
+ <section class="caixa-magic">
+    <h1>Paleta & Atmosfera</h1>
+    <p>As cores transformam a forma como sentimos e enxergamos o mundo. Cada tonalidade carrega uma energia própria: a calma profunda do azul, a intensidade do vermelho, o calor do laranja e o mistério criativo do roxo.</p>
+    <p><strong>Explore as páginas:</strong> navegue pelo menu superior para conhecer a atmosfera de cada cor e acessar a área de contato.</p>
+
+    <button type="button" id="btn-curiosidade">Ver curiosidade</button>
+    <button type="button" id="btn-opacidade">Modo transparente</button>
+    <p id="texto-curiosidade" class="escondido">
+      <strong>Curiosidade:</strong> na teoria das cores, tons quentes como o vermelho e o laranja costumam transmitir energia e movimento, enquanto tons frios como o azul passam sensação de calma e foco.
+    </p>
+
+    <div class="mini-jogo">
+      <h3>Mini-jogo: Desafio das Cores</h3>
+      <p id="pergunta-jogo">Qual cor costuma transmitir mais calma e confiança em interfaces?</p>
+      <div class="opcoes-jogo">
+        <button type="button" class="opcao-cor" data-correta="true">Azul</button>
+        <button type="button" class="opcao-cor" data-correta="false">Vermelho</button>
+        <button type="button" class="opcao-cor" data-correta="false">Laranja</button>
+      </div>
+      <p id="resultado-jogo" class="escondido"></p>
+      <p id="placar-jogo">Pontos: 0</p>
+      <button type="button" id="btn-proxima-pergunta" class="escondido">Próxima pergunta</button>
+    </div>
+  </section>
+
+<script src="script.js"></script>
+</body>
+</html>
