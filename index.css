@@ -207,17 +207,30 @@ body.pagina-purple {
 }
 
 /* Responsividade para celular */
-@media (max-width: 600px) {
+@media (max-width: 768px) {
   nav ul {
-    flex-direction: column;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     align-items: center;
-    gap: 8px;
+    gap: 6px 12px;
+    padding: 6px 10px;
+    margin: 0;
+    list-style: none;
   }
 
-  .caixa-magic {
-    width: 90%;
-    padding: 18px;
+  nav li {
+    flex: 0 1 auto;
+    width: auto;
   }
+
+  nav a {
+    display: inline-block;
+    width: auto;
+    padding: 4px 6px;
+    font-size: 14px;
+  }
+
 }
 
 .mini-jogo {
