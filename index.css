@@ -1,333 +1,128 @@
+
+/* Reset básico e caixa de tamanho previsível */
 * {
   box-sizing: border-box;
 }
 
+/* Fundo principal (página inicial / padrão) */
 body {
   margin: 0;
-  min-height: 100vh;
-  background-position: center;
-  background-repeat: no-repeat;
+  padding: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ffffff;
+  background-color: #12121c;
+  background-image: url("colorido_2.jpg");
   background-size: cover;
-  font-family: Arial, sans-serif;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
 }
 
-body.pagina-magic {
-  background-image: url("colorido.jpg");
+/* Classes para trocar o fundo de páginas ou seções temáticas */
+body.tema-azul,
+.tema-azul {
+  background-image: url("fundoazul3_2.jpg");
 }
 
-nav ul {
-  list-style: none;
-  margin: 0;
-  padding: 20px 40px;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 16px;
+body.tema-laranja,
+.tema-laranja {
+  background-image: url("fundolaranja_2.jpg");
 }
 
-nav a {
-  color: #ffffff;
-  font-size: 24px;
-  font-weight: bold;
-  text-decoration: none;
+body.tema-roxo,
+.tema-roxo {
+  background-image: url("fundoroxo_2.jpg");
 }
 
-.caixa-magic {
-  background-color: rgba(0, 0, 0, 0.35);
-  color: #ffffff;
-  font-weight: bold;
-  padding: 18px 24px;
-  border-radius: 10px;
-  max-width: 760px;
-  width: 90%;
-  margin: 28px auto;
-  line-height: 1.5;
-  display: block;
-}
-
-.caixa-magic p {
-  margin: 0;
-  font-size: 16px;
-  white-space: normal;
-}
-
-body.pagina-purple .caixa-magic p {
-  font-size: 16px !important;
-}
-
-body.pagina-blue {
-  background-image: url("fundoazul3.jpg");
-}
-
-body.pagina-red {
+body.tema-vermelho,
+.tema-vermelho {
   background-image: url("fundovermelho2.jpg");
-
 }
 
-body.pagina-orange {
-  background-image: url("fundolaranja.jpg");
-}
-
-body.pagina-purple {
-  background-image: url("fundoroxo.jpg");
-}
-
- body.pagina-colorido {
-  background-image: url("colorido.jpg");
- }
-
- .escondido {
-  display: none;
-}
-
-#btn-curiosidade {
-  margin-top: 12px;
-  padding: 8px 14px;
-  border: none;
-  border-radius: 6px;
-  background-color: #ffffff;
-  color: #111111;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-#texto-curiosidade {
-  margin-top: 10px;
-}
-
-.caixa-magic {
-  transition: background-color 0.3s ease;
-}
-
-.caixa-magic.modo-transparente {
-  background-color: rgba(0, 0, 0, 0.15) !important;
-}
-
-#btn-opacidade {
-  margin-top: 12px;
-  padding: 8px 14px;
-  border: 1px solid #ffffff;
-  border-radius: 6px;
-  background-color: transparent;
+/* Camada escura semiopaca para manter os textos legíveis sobre as imagens */
+header,
+nav,
+main,
+section,
+article,
+footer,
+.card,
+.container,
+.box {
+  background-color: rgba(15, 15, 25, 0.82);
   color: #ffffff;
-  font-weight: bold;
-  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
 }
 
-.caixa-magic {
-  transition: background-color 0.3s ease;
-}
-
-.caixa-magic.modo-transparente {
-  background-color: rgba(0, 0, 0, 0.15) !important;
-}
-
-#btn-opacidade {
-  margin-top: 12px;
-  padding: 8px 14px;
-  border: 1px solid #ffffff;
-  border-radius: 6px;
-  background-color: transparent;
+/* Garante leitura clara em títulos e parágrafos */
+h1,
+h2,
+h3,
+h4,
+p,
+label,
+li {
   color: #ffffff;
-  font-weight: bold;
-  cursor: pointer;
 }
 
-/* Mini-paleta de cores clicável */
-.paleta-cores {
+/* Navegação e links de menu com alto contraste */
+nav {
   display: flex;
-  justify-content: center;
-  gap: 12px;
-  margin: 18px 0;
   flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
 }
 
-.amostra-cor {
-  padding: 12px 16px;
+nav a,
+.btn,
+button,
+input[type="submit"] {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #11111a;
   border: 2px solid #ffffff;
   border-radius: 8px;
-  color: #ffffff;
-  font-weight: bold;
-  cursor: pointer;
-  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
-  transition: transform 0.2s ease;
-}
-
-.amostra-cor:hover {
-  transform: scale(1.08);
-}
-
-/* Botão e caixa de dica */
-#btn-dica {
-  margin-top: 10px;
   padding: 10px 16px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
+  font-size: 15px;
   font-weight: bold;
-}
-
-.caixa-dica {
-  margin-top: 10px;
-  font-style: italic;
-}
-
-/* Formulário da página Contact */
-.form-contato {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin-top: 16px;
-}
-
-.form-contato input,
-.form-contato textarea {
-  padding: 10px;
-  border-radius: 6px;
-  border: none;
-  font-family: inherit;
-}
-
-.form-contato button {
-  padding: 10px;
-  border: none;
-  border-radius: 6px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-/* Rodapé */
-.rodape {
-  text-align: center;
-  padding: 15px;
-  margin-top: 30px;
-  font-size: 0.9rem;
-  color: #ffffff;
-  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
-}
-
-/* Responsividade para celular */
-@media (max-width: 600px) {
-  nav ul {
-    flex-direction: column;
-    align-items: center;
-    gap: 8px;
-  }
-
-  .caixa-magic {
-    width: 90%;
-    padding: 18px;
-  }
-}
-
-.mini-jogo {
-  margin-top: 20px;
-  padding: 16px;
-  border-radius: 10px;
-  background-color: rgba(0, 0, 0, 0.25);
-}
-
-.opcoes-jogo {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 12px 0;
-}
-
-.opcao-cor {
-  padding: 10px 14px;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  font-weight: bold;
-}
-
-/* Sublinhado padrão em todos os links de navegação */
-nav a {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
-/* Sublinhado decorativo para aplicar onde quiser */
-.sublinhado-magic {
-  display: inline-block;
-  border-bottom: 3px solid currentColor;
-  padding-bottom: 3px;
-}
-
-/* Cores temáticas nos links/sublinhados */
-nav a[href*="page"] {
-  color: #6b93e9;
-  border-bottom: 2px solid #4975d4;
-}
-
-nav a[href*="projetc"] {
-  color: #e60e0e;
-  border-bottom: 2px solid #e80f0f;
-}
-
-nav a[href*="purple"] {
-  color: #a847f3;
-  border-bottom: 2px solid #592085;
-}
-
-nav a[href*="contact"] {
-  color: #eb7c14;
-  border-bottom: 2px solid #eb7c14;
-}
-
-.magic-colorido {
-  display: inline-block;
-  font-weight: bold;
-  background: linear-gradient(90deg, #ff5c5c, #ff9f43, #4da6ff, #c77dff);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-.barra-pesquisa {
-  position: relative;
-  margin: 12px 0;
-}
-
-#input-pesquisa {
-  padding: 8px 14px;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  background: rgba(0, 0, 0, 0.25);
-  color: #ffffff;
-  outline: none;
-}
-
-#input-pesquisa::placeholder {
-  color: rgba(255, 255, 255, 0.75);
-}
-
-.resultados-pesquisa {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  margin-top: 6px;
-  min-width: 220px;
-  list-style: none;
-  background: rgba(20, 20, 28, 0.95);
-  border-radius: 10px;
-  padding: 6px;
-  z-index: 20;
-}
-
-.resultados-pesquisa li a,
-.resultados-pesquisa .sem-resultado {
-  display: block;
-  padding: 8px 10px;
-  color: #ffffff;
   text-decoration: none;
-  border-radius: 6px;
-  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.resultados-pesquisa li a:hover {
-  background: rgba(255, 255, 255, 0.14);
+nav a:hover,
+.btn:hover,
+button:hover,
+input[type="submit"]:hover,
+nav a:focus,
+.btn:focus,
+button:focus {
+  background-color: #11111a;
+  color: #ffffff;
+  border-color: #ffffff;
 }
+
+/* Campos de formulário na página de contato */
+input,
+textarea,
+select {
+  width: 100%;
+  background-color: #ffffff;
+  color: #11111a;
+  border: 2px solid #11111a;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 15px;
+  margin-top: 6px;
+  margin-bottom: 14px;
+}
+
+  
+
+ 
+
 
 
